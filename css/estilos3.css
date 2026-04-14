@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #ddd;
+    margin: 0;
+}
+
+.contenedorprincipal {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+}
+
+.encabezadoprincipal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.textologo {
+    font-family: cursive;
+}
+
+.menuprincipal {
+    text-align: right;
+}
+
+.menuprincipal div {
+    margin-bottom: 5px;
+}
+
+.menuprincipal a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #555;
+}
+
+.seccionprincipal {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    align-items: flex-start;
+}
+
+.imagendestacada {
+    width: 60%;
+}
+
+.imagendestacada img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.galerialateral {
+    width: 40%;
+}
+
+.galerialateral h3 {
+    margin-top: 0;
+}
+
+.cuadriculagaleria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cuadriculagaleria img {
+    width: 30%;
+    height: 90px;
+    object-fit: cover;
+}
+
+.tituloseccion {
+    margin-top: 20px;
+}
+
+.galeriaprincipal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.galeriaprincipal img {
+    width: 32%;
+    height: 120px;
+    object-fit: cover;
+}
+
+.seccioninfo {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.bloqueinfo {
+    width: 50%;
+}
+
+.bloqueinfo h4 {
+    margin-bottom: 10px;
+}
+
+.bloqueinfo p {
+    font-size: 13px;
+    color: #555;
+}
